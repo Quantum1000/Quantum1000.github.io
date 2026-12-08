@@ -6,7 +6,7 @@ layout: page
 ---
 More things I've worked on can be seen at my github, https://github.com/Quantum1000, also found at the bottom of this page.
 
-Fractal Art Generator: https://github.com/Quantum1000/Fractals
+Fractal Art Generator: [launch](fractals/app/) · [GitHub](https://github.com/Quantum1000/Fractals)
 - [summary](fractals)
 
 Nexus VR inverse kinematics contribution: https://github.com/NexusSocial/nexus-vr/pull/56
